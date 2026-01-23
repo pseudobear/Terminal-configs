@@ -19,47 +19,30 @@ setopt HIST_REDUCE_BLANKS        # Remove superfluous blanks before recording en
 setopt HIST_VERIFY               # Don't execute immediately upon history expansion.
 setopt HIST_BEEP                 # Beep when accessing nonexistent history.
 
-# Ease of use variables
-PSV="142.93.149.115"
-
-# adding some of those spicy scripts
-path+=~/bin/
-path+=~/julia-1.8.1/bin
-
 # jazzing everything up
-PROMPT='%F{75}%n%f@%m %F{159}%~%f %# '
+PROMPT='%n%f@%m %~%f %# '
 RPROMPT='%t'
 
-export LSCOLORS=GxFxCxDxbxegedabagaced
+export LSCOLORS=ExFxCxDxBxexdxabagacBd
 export CLICOLOR=1
 
-test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
+# test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
-#tab completions for flags for colorls
-source $(dirname $(gem which colorls))/tab_complete.sh
 
 # aliases for colorls
-alias lc='colorls -lA --sd'
-alias ls='colorls'
+#alias lc='colorls -lA --sd'
+#alias ls='colorls'
 
-alias ll='colorls -l'
+#alias ll='colorls -l'
 
 alias tkp="tmux kill-pane"
 alias tkw="tmux kill-window"
 
 # look at pickle file
-alias pvw="python3 -mpickle "
+#alias pvw="python3 -mpickle "
 
 # Replace ".bash" with your shell if you're not using bash
 # Possible values are: setup.bash, setup.sh, setup.zsh
-source /opt/ros/humble/setup.zsh
-source ~/dev/wall_panels/bb_ws/install/setup.zsh
-source ~/dev/base_ws/install/setup.zsh
-
-eval $(thefuck --alias)
-
-export FAST_DOWNWARD_PATH='/home/fakebear/dev/wall_panels/downward'
-export CXXFLAGS="$CXXFLAGS -std=c++14"
 
 bindkey -v
 bindkey '^R' history-incremental-search-backward
