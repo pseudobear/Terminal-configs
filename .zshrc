@@ -23,7 +23,7 @@ setopt HIST_BEEP                 # Beep when accessing nonexistent history.
 PROMPT='%n%f@%m %~%f %# '
 RPROMPT='%t'
 
-export LSCOLORS=ExFxCxDxBxexdxabagacBd
+export LSCOLORS=AxFxhxhxBxhxhxababagacBd
 export CLICOLOR=1
 
 # test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
@@ -46,3 +46,6 @@ alias tkw="tmux kill-window"
 
 bindkey -v
 bindkey '^R' history-incremental-search-backward
+
+# zsh builtin autocomplete
+autoload -Uz compinit && compinit
