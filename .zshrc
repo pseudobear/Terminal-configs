@@ -49,3 +49,19 @@ bindkey '^R' history-incremental-search-backward
 
 # zsh builtin autocomplete
 autoload -Uz compinit && compinit
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+
+export CLAUDE_CODE_USE_BEDROCK=1
+
+export PATH="$HOME/.local/bin:$PATH"
+
+
+# AWN Claude Code - managed by setup_claudecode_llmgateway.sh
+source "$HOME/.config/awn-claudecode-support/shell.include"
+
+source ~/.apikeys

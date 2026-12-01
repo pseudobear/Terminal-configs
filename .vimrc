@@ -3,9 +3,9 @@ call plug#begin('~/.vim/plugged')
 call plug#end()
 
 set nocompatible 
-set conceallevel=2
 syntax on 
 
+set nofixeol
 set lazyredraw
 set ttyfast
 set nowrap
